@@ -2,9 +2,9 @@ Welcome to the video-game-collection-tracker wiki!
 
 // TODO: Move this to a more appropriate page
 # Project ideas:
-//test
+
 ## High-level Requirements
-* Project is written in Django
+* Project is written in Django using RESTful services
 * Postgres DB is used
 * Deploy using Docker containers
 * A video game database exists
